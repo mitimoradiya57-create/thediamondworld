@@ -1,0 +1,17 @@
+{
+  "name": "The Diamond World — Where Elegance Meets Brilliance",
+  "short_name": "The Diamond World",
+  "description": "Modern minimal fine diamond jewellery crafted to your chosen metal, gold karat, and certified diamond carat weight.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#111110",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
